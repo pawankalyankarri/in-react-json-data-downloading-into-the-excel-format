@@ -1,0 +1,681 @@
+{
+    "status": true,
+    "message": "Validation executed successfully",
+    "data": [
+        {
+            "header": {
+                "validation_id": "SAP-APID-5-VA01-202510241430-0246-1f6c48",
+                "validation_description": "OBJ-TEST-VA01-01 test",
+                "execution_time": 6.468674,
+                "execution_date_time": "2025-10-27T09:35:03.191889+00:00",
+                "job_id": 160,
+                "executed_by": "User",
+                "validation_execution_cycle": 102,
+                "test_case_id": "-",
+                "test_cycle": 1,
+                "application_label": "SAP",
+                "object_type": "transaction",
+                "module": "Sales and Distribution",
+                "sub_module": "Sales",
+                "object_label": "",
+                "object": "",
+                "tcode": "VA01",
+                "input_document": "0000012345"
+            },
+            "summary": {
+                "rows": [
+                    {
+                        "side": "source",
+                        "total_count": 3,
+                        "total_passed": 3,
+                        "total_failed": 0,
+                        "match_function": "aggregation",
+                        "source_vs_target": "VBAP.NETWR_vs_VBAK.NETWR"
+                    },
+                    {
+                        "side": "target",
+                        "total_count": 1,
+                        "total_passed": 1,
+                        "total_failed": 0,
+                        "match_function": "aggregation",
+                        "source_vs_target": "VBAP.NETWR_vs_VBAK.NETWR"
+                    },
+                    {
+                        "side": "source",
+                        "total_count": 3,
+                        "total_passed": 3,
+                        "total_failed": 0,
+                        "match_function": "aggregation",
+                        "source_vs_target": "VBAP.WAERK_vs_VBAK.WAERK"
+                    },
+                    {
+                        "side": "target",
+                        "total_count": 1,
+                        "total_passed": 1,
+                        "total_failed": 0,
+                        "match_function": "aggregation",
+                        "source_vs_target": "VBAP.WAERK_vs_VBAK.WAERK"
+                    },
+                    {
+                        "side": "source",
+                        "total_count": 3,
+                        "total_passed": 0,
+                        "total_failed": 3,
+                        "match_function": "aggregation",
+                        "source_vs_target": "VBPA.PARVW_vs_CONSTANT"
+                    },
+                    {
+                        "side": "target",
+                        "total_count": 0,
+                        "total_passed": 0,
+                        "total_failed": 0,
+                        "match_function": "aggregation",
+                        "source_vs_target": "VBPA.PARVW_vs_CONSTANT"
+                    },
+                    {
+                        "side": "source",
+                        "total_count": 3,
+                        "total_passed": 3,
+                        "total_failed": 0,
+                        "match_function": "aggregation",
+                        "source_vs_target": "LIPS.VGPOS_vs_VBAP.POSNR"
+                    },
+                    {
+                        "side": "target",
+                        "total_count": 3,
+                        "total_passed": 3,
+                        "total_failed": 0,
+                        "match_function": "aggregation",
+                        "source_vs_target": "LIPS.VGPOS_vs_VBAP.POSNR"
+                    },
+                    {
+                        "side": "source",
+                        "total_count": 2,
+                        "total_passed": 2,
+                        "total_failed": 0,
+                        "match_function": "aggregation",
+                        "source_vs_target": "KNB1.WAERS_vs_VBAK.WAERK"
+                    },
+                    {
+                        "side": "target",
+                        "total_count": 1,
+                        "total_passed": 1,
+                        "total_failed": 0,
+                        "match_function": "aggregation",
+                        "source_vs_target": "KNB1.WAERS_vs_VBAK.WAERK"
+                    }
+                ]
+            },
+            "field_summary": {
+                "columns": [
+                    "Field",
+                    "Source Passed",
+                    "Target Passed",
+                    "Source Failed",
+                    "Target Failed",
+                    "Overall Status",
+                    "Relationship",
+                    "Operation",
+                    "source_vs_target"
+                ],
+                "rows": [
+                    {
+                        "Field": "NETWR - NETWR",
+                        "Source Passed": 3,
+                        "Target Passed": 1,
+                        "Source Failed": 0,
+                        "Target Failed": 0,
+                        "Overall Status": "Passed",
+                        "Relationship": "Aggregation",
+                        "Operation": "sum",
+                        "source_vs_target": "VBAP.NETWR_vs_VBAK.NETWR"
+                    },
+                    {
+                        "Field": "WAERK - WAERK",
+                        "Source Passed": 3,
+                        "Target Passed": 1,
+                        "Source Failed": 0,
+                        "Target Failed": 0,
+                        "Overall Status": "Passed",
+                        "Relationship": "1:1",
+                        "Operation": "",
+                        "source_vs_target": "VBAP.WAERK_vs_VBAK.WAERK"
+                    },
+                    {
+                        "Field": "PARVW",
+                        "Source Passed": 0,
+                        "Target Passed": 0,
+                        "Source Failed": 3,
+                        "Target Failed": 0,
+                        "Overall Status": "Failed",
+                        "Relationship": "Constant",
+                        "Operation": "",
+                        "source_vs_target": "VBPA.PARVW_vs_CONSTANT"
+                    },
+                    {
+                        "Field": "VGPOS - POSNR",
+                        "Source Passed": 3,
+                        "Target Passed": 3,
+                        "Source Failed": 0,
+                        "Target Failed": 0,
+                        "Overall Status": "Passed",
+                        "Relationship": "Aggregation",
+                        "Operation": "count",
+                        "source_vs_target": "LIPS.VGPOS_vs_VBAP.POSNR"
+                    },
+                    {
+                        "Field": "WAERS - WAERK",
+                        "Source Passed": 2,
+                        "Target Passed": 1,
+                        "Source Failed": 0,
+                        "Target Failed": 0,
+                        "Overall Status": "Passed",
+                        "Relationship": "1:1",
+                        "Operation": "",
+                        "source_vs_target": "KNB1.WAERS_vs_VBAK.WAERK"
+                    }
+                ]
+            },
+            "rule_wise_summary": {
+                "columns": [
+                    "Rule Name",
+                    "Source",
+                    "Target",
+                    "Total",
+                    "Passed",
+                    "Failed",
+                    "Errors",
+                    "Status",
+                    "Type"
+                ],
+                "rows": [
+                    {
+                        "rule_id": "KNB1.WAERS_vs_VBAK.WAERK",
+                        "rule_name": "KNB1.WAERS_vs_VBAK.WAERK",
+                        "source_table": "KNB1",
+                        "source_field": "WAERS",
+                        "target_table": "VBAK",
+                        "target_field": "WAERK",
+                        "total_count": 2,
+                        "passed_count": 2,
+                        "failed_count": 0,
+                        "error_count": 0,
+                        "overall_status": "PASS",
+                        "relationship": "1:1",
+                        "operation": ""
+                    },
+                    {
+                        "rule_id": "LIPS.VGPOS_vs_VBAP.POSNR",
+                        "rule_name": "LIPS.VGPOS_vs_VBAP.POSNR",
+                        "source_table": "LIPS",
+                        "source_field": "VGPOS",
+                        "target_table": "VBAP",
+                        "target_field": "POSNR",
+                        "total_count": 1,
+                        "passed_count": 1,
+                        "failed_count": 0,
+                        "error_count": 0,
+                        "overall_status": "PASS",
+                        "relationship": "Aggregation",
+                        "operation": "count"
+                    },
+                    {
+                        "rule_id": "VBAP.NETWR_vs_VBAK.NETWR",
+                        "rule_name": "VBAP.NETWR_vs_VBAK.NETWR",
+                        "source_table": "VBAP",
+                        "source_field": "NETWR",
+                        "target_table": "VBAK",
+                        "target_field": "NETWR",
+                        "total_count": 1,
+                        "passed_count": 1,
+                        "failed_count": 0,
+                        "error_count": 0,
+                        "overall_status": "PASS",
+                        "relationship": "Aggregation",
+                        "operation": "sum"
+                    },
+                    {
+                        "rule_id": "VBAP.WAERK_vs_VBAK.WAERK",
+                        "rule_name": "VBAP.WAERK_vs_VBAK.WAERK",
+                        "source_table": "VBAP",
+                        "source_field": "WAERK",
+                        "target_table": "VBAK",
+                        "target_field": "WAERK",
+                        "total_count": 3,
+                        "passed_count": 3,
+                        "failed_count": 0,
+                        "error_count": 0,
+                        "overall_status": "PASS",
+                        "relationship": "1:1",
+                        "operation": ""
+                    },
+                    {
+                        "rule_id": "VBPA.PARVW_vs_CONSTANT",
+                        "rule_name": "VBPA.PARVW_vs_CONSTANT",
+                        "source_table": "VBPA",
+                        "source_field": "PARVW",
+                        "target_table": "CONSTANT",
+                        "target_field": "",
+                        "total_count": 3,
+                        "passed_count": 0,
+                        "failed_count": 3,
+                        "error_count": 0,
+                        "overall_status": "FAIL",
+                        "relationship": "Constant",
+                        "operation": ""
+                    }
+                ]
+            },
+            "line_items": [
+                {
+                    "field": "VBELN",
+                    "source_value": "0000012345",
+                    "target_value": "0000012345",
+                    "operator": "equals",
+                    "status": "pass",
+                    "source_vs_target": "VBAK.VBELN_vs_VBAK.VBELN"
+                },
+                {
+                    "field": "NETWR",
+                    "source_value": 4250.0,
+                    "target_value": 4250.0,
+                    "operator": "equals",
+                    "status": "pass",
+                    "source_vs_target": "VBAP.NETWR_vs_VBAK.NETWR",
+                    "drilldown": {
+                        "columns": [
+                            "fields",
+                            "source value",
+                            "target value",
+                            "operator"
+                        ],
+                        "rows": [
+                            {
+                                "field": "VBELN",
+                                "source_value": "0000012345",
+                                "target_value": "0000012345",
+                                "operator": "equals"
+                            },
+                            {
+                                "field": "NETWR",
+                                "source_value": 1000.0,
+                                "target_value": 4250.0,
+                                "operator": "equals"
+                            },
+                            {
+                                "field": "NETWR",
+                                "source_value": 750.0,
+                                "target_value": null,
+                                "operator": "equals"
+                            },
+                            {
+                                "field": "NETWR",
+                                "source_value": 2500.0,
+                                "target_value": null,
+                                "operator": "equals"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "field": "WAERK",
+                    "source_value": "USD",
+                    "target_value": "USD",
+                    "operator": "equals",
+                    "status": "pass",
+                    "source_vs_target": "VBAP.WAERK_vs_VBAK.WAERK"
+                },
+                {
+                    "field": "WAERK",
+                    "source_value": "USD",
+                    "target_value": "USD",
+                    "operator": "equals",
+                    "status": "pass",
+                    "source_vs_target": "VBAP.WAERK_vs_VBAK.WAERK"
+                },
+                {
+                    "field": "WAERK",
+                    "source_value": "USD",
+                    "target_value": "USD",
+                    "operator": "equals",
+                    "status": "pass",
+                    "source_vs_target": "VBAP.WAERK_vs_VBAK.WAERK"
+                },
+                {
+                    "field": "PARVW",
+                    "source_value": "AG",
+                    "target_value": "WE",
+                    "operator": "equals",
+                    "status": "fail",
+                    "source_vs_target": "VBPA.PARVW_vs_CONSTANT",
+                    "error_message": "Values not equal: 'AG' ≠ 'WE'"
+                },
+                {
+                    "field": "PARVW",
+                    "source_value": "RE",
+                    "target_value": "WE",
+                    "operator": "equals",
+                    "status": "fail",
+                    "source_vs_target": "VBPA.PARVW_vs_CONSTANT",
+                    "error_message": "Values not equal: 'RE' ≠ 'WE'"
+                },
+                {
+                    "field": "PARVW",
+                    "source_value": "RG",
+                    "target_value": "WE",
+                    "operator": "equals",
+                    "status": "fail",
+                    "source_vs_target": "VBPA.PARVW_vs_CONSTANT",
+                    "error_message": "Values not equal: 'RG' ≠ 'WE'"
+                },
+                {
+                    "field": "VGPOS",
+                    "source_value": 3.0,
+                    "target_value": 3.0,
+                    "operator": "equals",
+                    "status": "pass",
+                    "source_vs_target": "LIPS.VGPOS_vs_VBAP.POSNR",
+                    "drilldown": {
+                        "columns": [
+                            "fields",
+                            "source value",
+                            "target value",
+                            "operator"
+                        ],
+                        "rows": [
+                            {
+                                "field": "VBELN",
+                                "source_value": "0000012345",
+                                "target_value": "0000012345",
+                                "operator": "equals"
+                            },
+                            {
+                                "field": "VGPOS",
+                                "source_value": 10.0,
+                                "target_value": 10.0,
+                                "operator": "equals"
+                            },
+                            {
+                                "field": "VGPOS",
+                                "source_value": 20.0,
+                                "target_value": 20.0,
+                                "operator": "equals"
+                            },
+                            {
+                                "field": "VGPOS",
+                                "source_value": 30.0,
+                                "target_value": 30.0,
+                                "operator": "equals"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "field": "WAERS",
+                    "source_value": "USD",
+                    "target_value": "USD",
+                    "operator": "equals",
+                    "status": "pass",
+                    "source_vs_target": "KNB1.WAERS_vs_VBAK.WAERK"
+                },
+                {
+                    "field": "WAERS",
+                    "source_value": "USD",
+                    "target_value": "USD",
+                    "operator": "equals",
+                    "status": "pass",
+                    "source_vs_target": "KNB1.WAERS_vs_VBAK.WAERK"
+                }
+            ],
+            "table_wise_data": [
+                {
+                    "dataset": "0001",
+                    "table_name": "KNB1",
+                    "table_description": "Customer Master (Company Code)",
+                    "table_keys": {
+                        "KUNNR": "0000100001"
+                    },
+                    "target_tables": "VBAK",
+                    "columns": [
+                        "Field",
+                        "Field Text",
+                        "Actual Value",
+                        "Validation",
+                        "Expected Value",
+                        "Result"
+                    ],
+                    "fields": [
+                        {
+                            "field": "WAERS",
+                            "field_text": "Currency Key",
+                            "actual_value": "USD",
+                            "validation": "EQ",
+                            "expected_value": "USD",
+                            "result": "PASS",
+                            "source_vs_target": "KNB1.WAERS_vs_VBAK.WAERK",
+                            "rule_name": "KNB1.WAERS_vs_VBAK.WAERK"
+                        },
+                        {
+                            "field": "WAERS",
+                            "field_text": "Currency Key",
+                            "actual_value": "USD",
+                            "validation": "EQ",
+                            "expected_value": "USD",
+                            "result": "PASS",
+                            "source_vs_target": "KNB1.WAERS_vs_VBAK.WAERK",
+                            "rule_name": "KNB1.WAERS_vs_VBAK.WAERK"
+                        }
+                    ]
+                },
+                {
+                    "dataset": "0002",
+                    "table_name": "LIPS",
+                    "table_description": "SD document: Delivery: Item data",
+                    "table_keys": {
+                        "VBELN": "0000012345"
+                    },
+                    "target_tables": "VBAP",
+                    "columns": [
+                        "Field",
+                        "Field Text",
+                        "Actual Value",
+                        "Validation",
+                        "Expected Value",
+                        "Result"
+                    ],
+                    "fields": [
+                        {
+                            "field": "VGPOS",
+                            "field_text": "Reference Item",
+                            "actual_value": 3.0,
+                            "validation": "EQ",
+                            "expected_value": 3.0,
+                            "result": "PASS",
+                            "source_vs_target": "LIPS.VGPOS_vs_VBAP.POSNR",
+                            "rule_name": "LIPS.VGPOS_vs_VBAP.POSNR",
+                            "drilldown": {
+                                "columns": [
+                                    "fields",
+                                    "source value",
+                                    "target value",
+                                    "operator"
+                                ],
+                                "rows": [
+                                    {
+                                        "field": "VBELN",
+                                        "source_value": "0000012345",
+                                        "target_value": "0000012345",
+                                        "operator": "equals"
+                                    },
+                                    {
+                                        "field": "VGPOS",
+                                        "source_value": 10.0,
+                                        "target_value": 10.0,
+                                        "operator": "equals"
+                                    },
+                                    {
+                                        "field": "VGPOS",
+                                        "source_value": 20.0,
+                                        "target_value": 20.0,
+                                        "operator": "equals"
+                                    },
+                                    {
+                                        "field": "VGPOS",
+                                        "source_value": 30.0,
+                                        "target_value": 30.0,
+                                        "operator": "equals"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "dataset": "0003",
+                    "table_name": "VBAP",
+                    "table_description": "Sales Document Item",
+                    "table_keys": {
+                        "VBELN": "0000012345"
+                    },
+                    "target_tables": "VBAK",
+                    "columns": [
+                        "Field",
+                        "Field Text",
+                        "Actual Value",
+                        "Validation",
+                        "Expected Value",
+                        "Result"
+                    ],
+                    "fields": [
+                        {
+                            "field": "NETWR",
+                            "field_text": "Net Value",
+                            "actual_value": 4250.0,
+                            "validation": "EQ",
+                            "expected_value": 4250.0,
+                            "result": "PASS",
+                            "source_vs_target": "VBAP.NETWR_vs_VBAK.NETWR",
+                            "rule_name": "VBAP.NETWR_vs_VBAK.NETWR",
+                            "drilldown": {
+                                "columns": [
+                                    "fields",
+                                    "source value",
+                                    "target value",
+                                    "operator"
+                                ],
+                                "rows": [
+                                    {
+                                        "field": "VBELN",
+                                        "source_value": "0000012345",
+                                        "target_value": "0000012345",
+                                        "operator": "equals"
+                                    },
+                                    {
+                                        "field": "NETWR",
+                                        "source_value": 1000.0,
+                                        "target_value": 4250.0,
+                                        "operator": "equals"
+                                    },
+                                    {
+                                        "field": "NETWR",
+                                        "source_value": 750.0,
+                                        "target_value": null,
+                                        "operator": "equals"
+                                    },
+                                    {
+                                        "field": "NETWR",
+                                        "source_value": 2500.0,
+                                        "target_value": null,
+                                        "operator": "equals"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "field": "WAERK",
+                            "field_text": "Document Currency",
+                            "actual_value": "USD",
+                            "validation": "EQ",
+                            "expected_value": "USD",
+                            "result": "PASS",
+                            "source_vs_target": "VBAP.WAERK_vs_VBAK.WAERK",
+                            "rule_name": "VBAP.WAERK_vs_VBAK.WAERK"
+                        },
+                        {
+                            "field": "WAERK",
+                            "field_text": "Document Currency",
+                            "actual_value": "USD",
+                            "validation": "EQ",
+                            "expected_value": "USD",
+                            "result": "PASS",
+                            "source_vs_target": "VBAP.WAERK_vs_VBAK.WAERK",
+                            "rule_name": "VBAP.WAERK_vs_VBAK.WAERK"
+                        },
+                        {
+                            "field": "WAERK",
+                            "field_text": "Document Currency",
+                            "actual_value": "USD",
+                            "validation": "EQ",
+                            "expected_value": "USD",
+                            "result": "PASS",
+                            "source_vs_target": "VBAP.WAERK_vs_VBAK.WAERK",
+                            "rule_name": "VBAP.WAERK_vs_VBAK.WAERK"
+                        }
+                    ]
+                },
+                {
+                    "dataset": "0004",
+                    "table_name": "VBPA",
+                    "table_description": "Sales Document: Partner",
+                    "table_keys": {
+                        "VBELN": "0000012345"
+                    },
+                    "target_tables": "-",
+                    "columns": [
+                        "Field",
+                        "Field Text",
+                        "Actual Value",
+                        "Validation",
+                        "Expected Value",
+                        "Result"
+                    ],
+                    "fields": [
+                        {
+                            "field": "PARVW",
+                            "field_text": "Partner Function",
+                            "actual_value": "AG",
+                            "validation": "EQ",
+                            "expected_value": "WE",
+                            "result": "FAIL",
+                            "source_vs_target": "VBPA.PARVW_vs_CONSTANT",
+                            "rule_name": "VBPA.PARVW_vs_CONSTANT",
+                            "error_message": "Values not equal: 'AG' ≠ 'WE'"
+                        },
+                        {
+                            "field": "PARVW",
+                            "field_text": "Partner Function",
+                            "actual_value": "RE",
+                            "validation": "EQ",
+                            "expected_value": "WE",
+                            "result": "FAIL",
+                            "source_vs_target": "VBPA.PARVW_vs_CONSTANT",
+                            "rule_name": "VBPA.PARVW_vs_CONSTANT",
+                            "error_message": "Values not equal: 'RE' ≠ 'WE'"
+                        },
+                        {
+                            "field": "PARVW",
+                            "field_text": "Partner Function",
+                            "actual_value": "RG",
+                            "validation": "EQ",
+                            "expected_value": "WE",
+                            "result": "FAIL",
+                            "source_vs_target": "VBPA.PARVW_vs_CONSTANT",
+                            "rule_name": "VBPA.PARVW_vs_CONSTANT",
+                            "error_message": "Values not equal: 'RG' ≠ 'WE'"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
